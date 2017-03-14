@@ -8,7 +8,7 @@
 * [January Lisp Game Jam](https://itch.io/jam/january-2016-lisp-game-jam)
 
 ### 2012
-* [Spring Lisp Game Jam] (2012-Spring-Lisp-Game-Jam)
+* [Spring Lisp Game Jam](2012-Spring-Lisp-Game-Jam)
 
 ### 2011
 * [Spring Lisp Game Jam](2011-Spring-Lisp-Game-Jam)
