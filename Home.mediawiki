@@ -16,7 +16,6 @@ We've been updating the wiki to make it a more comprehensive resource for the Li
 === Community ===
 * IRC: chat.freenode.net #lispgames #lisp and #scheme
 * [http://twitter.com/lispgames lispgames on Twitter]
-* [http://lisp-qix.blogspot.com WarWeasle's Qix/CLinch blog]
 
 
 ----
