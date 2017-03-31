@@ -8,7 +8,7 @@ Being a standardized language, it has several implementations. Popular choices f
 * [https://github.com/lispgames/cl-sdl2 cl-sdl2] is a Common Lisp wrapper for the SDL 2.0 C Library.
 * [https://github.com/AlexCharlton/cl-glfw3 cl-glfw3] provides bindings for the GLFW 3.x library for Common Lisp.
 * [http://www.cliki.net/CLX CLX] provides an implementation of the X Window System protocol to Lisp graphics library[ies] and applications.
-* [[Lispbuilder-SDL]] provides a set of bindings and Lispy abstractions for graphics, sound, input and other features. [''DEPRECATED'']
+* [[Lispbuilder-SDL]] provides a set of bindings and Lispy abstractions for graphics, sound, input and other features. [''Stable'']
 * [[cl-glfw]] is an open source, multi-platform library for opening a window, creating an OpenGL context and managing input. [''DEPRECATED'']
 
 = Graphics =
