@@ -1,5 +1,5 @@
 ### 2017
-* April Lisp Game Jam [PLANNED]
+* [April Lisp Game Jam](https://itch.io/jam/lisp-game-jam-2017-easy-mode)
 
 ### 2016
 * [Autumn Lisp Game Jam](https://itch.io/jam/autumn-2016-lisp-game-jam)
