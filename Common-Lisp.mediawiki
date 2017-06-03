@@ -10,6 +10,7 @@ Being a standardized language, it has several implementations. Popular choices f
 * [http://www.cliki.net/CLX CLX] provides an implementation of the X Window System protocol to Lisp graphics library[ies] and applications.
 * [[Lispbuilder-SDL]] provides a set of bindings and Lispy abstractions for graphics, sound, input and other features. [''Stable'']
 * [[cl-glfw]] is an open source, multi-platform library for opening a window, creating an OpenGL context and managing input. [''DEPRECATED'']
+* [http://shinmera.github.io/qtools/ Qtools] Qtools provides an accessible and lispy interface to the Qt 4 GUI toolkit.
 
 = Graphics =
 
@@ -39,6 +40,7 @@ Being a standardized language, it has several implementations. Popular choices f
 * [http://github.com/cbaggers/cl-soil cl-soil] is a work-in-progress wrapper around the [http://www.lonesock.net/soil.html SOIL] library.
 
 = Audio = 
+* [https://shirakumo.github.io/harmony harmony] is a simple-to-use but extensible sound system.
 * [[cl-openal]] provides CL bindings for OpenAL API.
 * [https://github.com/lispgames/cl-sdl2-mixer cl-sdl2-mixer] is a brief but usuable wrapper for SDL2_Mixer.
 * [http://thirdcog.eu/apps/cfxr cfxr]
@@ -49,12 +51,15 @@ Being a standardized language, it has several implementations. Popular choices f
 * [https://github.com/aerique/buclet buclet] - bindings for [http://bulletphysics.org/ Bullet Physics] library (3D) [''STALLED'']
 
 = Math =
+* [https://shinmera.github.io/3d-vectors 3d-vectors] This is a library for vector math in 3D space.
+* [https://shinmera.github.io/3d-matrices 3d-matrices] This is a library implementing common matrix operations, mainly intended as the counterpiece to 3d-vectors and thus being aimed at operations in 3D space.
 * [https://github.com/cbaggers/rtg-math rtg-math] provides a selection of the math routines most commonly needed for making realtime graphics in lisp.
 * [https://github.com/lispgames/mathkit mathkit] is a purely math-related utility kit, providing functions which can be useful for games, 3D, and GL in general.
 * [https://github.com/nikodemus/sb-cga sb-cga] is a highly optimized (incl. SSE) computer graphics algebra library for Common Lisp.
 * [https://git.axity.net/axion/net.axity.common-lisp.gamedev/src/master/math ax.math] is an efficient computer graphics math library written in portable Common Lisp with an emphasis on performance and clean code.
 
 = Game Engines =
+* [https://github.com/Shirakumo/trial Trial] An in-development game engine with a strong focus on modularity and extensibility.
 * [https://github.com/vydd/sketch Sketch] is a Common Lisp environment for the creation of electronic art, visual design, game prototyping, game making, computer graphics, exploration of human-computer interaction and more. It is inspired by [https://processing.org/ Processing Language] and shares some of the API.
 * [http://xelf.me/ Xelf] is a simple 2D game engine written in Common Lisp.
 * [https://github.com/borodust/cl-bodge cl-bodge] is a 3D-oriented game engine with support for window management, 3D/2D rendering, physics, 3D audio, text rendering, GUI, assets management and many more features under unified interface.
@@ -65,5 +70,8 @@ Being a standardized language, it has several implementations. Popular choices f
 * [[Until It Dies]] [''STALLED'']
 
 = Utilities =
+* [https://shirakumo.github.io/cl-fond/ cl-fond] This is a bindings library to libfond, a simple OpenGL text rendering engine.
+* [https://shirakumo.github.io/cl-gamepad cl-gamepad] This is a small wrapper library around libstem_gamepad, providing independent gamepad input support.
+* [https://shirakumo.github.io/cl-monitors/ cl-monitors] This is a small wrapper library around libmonitors, providing independent monitor resolution detection and change support.
 * [https://git.axity.net/axion/crawler2 crawler2] is an experimental map generation library. The goal is to be able to procedurally generate a map for use in a rogue-like, or other games.
 * [https://github.com/lispgames/sdf sdf] - SDF glyph atlas generator.
