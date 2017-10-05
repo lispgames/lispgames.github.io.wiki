@@ -24,3 +24,6 @@ Though it's very unlikely you'd be able to find enough free assets to make your 
 
 * Free Audio Software
 ** [http://www.bfxr.net/ Bfxr, online sound creation tool]
+
+* Other lists of resources
+** [https://notabug.org/Calinou/awesome-gamedev/src/master/README.md awesome-gamedev, A collection of free software and free culture resources for making amazing games.]
