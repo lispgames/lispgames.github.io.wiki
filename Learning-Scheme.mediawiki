@@ -4,4 +4,5 @@
 
 * Start with the Learning Scheme pages on [http://community.schemewiki.org/?category-learning-scheme Learning Scheme (Scheme Wiki)].
 * The [http://en.wikipedia.org/wiki/Scheme_(programming_language) Wikipedia page on Scheme] has an overview, code examples, and links. Browsing through the examples there will familiarize you with the syntax, which will help a lot in getting started.
+* The books [https://www.scheme.com/tspl3/ The Scheme Programming Language v3] and [https://www.scheme.com/tspl4/ The Scheme Programming Language v4].
 * If you have general Scheme questions, you can ask on #scheme on irc.freenode.org.
