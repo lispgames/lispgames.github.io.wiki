@@ -73,5 +73,5 @@ Being a standardized language, it has several implementations. Popular choices f
 * [https://shirakumo.github.io/cl-fond/ cl-fond] This is a bindings library to libfond, a simple OpenGL text rendering engine.
 * [https://shirakumo.github.io/cl-gamepad cl-gamepad] This is a small wrapper library around libstem_gamepad, providing independent gamepad input support.
 * [https://shirakumo.github.io/cl-monitors/ cl-monitors] This is a small wrapper library around libmonitors, providing independent monitor resolution detection and change support.
-* [https://github.com/mfiano/gamebox-dgen gamebox-dgen] is an experimental map generation library. The goal is to be able to procedurally generate a map for use in a rogue-like, or other games.
+* [https://www.michaelfiano.com/projects/gamebox-dgen gamebox-dgen] is an experimental map generation library. The goal is to be able to procedurally generate a map for use in a rogue-like, or other games.
 * [https://github.com/lispgames/sdf sdf] - SDF glyph atlas generator.
