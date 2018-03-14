@@ -59,12 +59,14 @@ Being a standardized language, it has several implementations. Popular choices f
 * [https://git.axity.net/axion/net.axity.common-lisp.gamedev/src/master/math ax.math] is an efficient computer graphics math library written in portable Common Lisp with an emphasis on performance and clean code.
 
 = Game Engines =
+* [https://github.com/HackerTheory/first-light First Light] *no description provided*
 * [https://github.com/Shirakumo/trial Trial] An in-development game engine with a strong focus on modularity and extensibility.
 * [https://github.com/vydd/sketch Sketch] is a Common Lisp environment for the creation of electronic art, visual design, game prototyping, game making, computer graphics, exploration of human-computer interaction and more. It is inspired by [https://processing.org/ Processing Language] and shares some of the API.
 * [http://xelf.me/ Xelf] is a simple 2D game engine written in Common Lisp.
 * [https://github.com/borodust/cl-bodge cl-bodge] is a 3D-oriented game engine with support for window management, 3D/2D rendering, physics, 3D audio, text rendering, GUI, assets management and many more features under unified interface.
 * The goal of [[glaw]] is to provide a collection of basic functionalities to help developing games.
 * [http://bitbucket.org/eeeickythump/cl-tcod/ CL-TCOD] library provides an interface (wrapper) between Common Lisp and the Doryen Library (libtcod).
+* [https://github.com/orthecreedence/ghostie ghostie] [''STALLED'']
 * [https://bitbucket.org/elliottslaughter/blackthorn-engine blackthorn] [''STALLED'']
 * [http://code.google.com/p/lisp-game-engine/ lisp-game-engine] [''STALLED'']
 * [[Until It Dies]] [''STALLED'']
