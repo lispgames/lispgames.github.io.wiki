@@ -59,7 +59,7 @@ Being a standardized language, it has several implementations. Popular choices f
 * [https://git.axity.net/axion/net.axity.common-lisp.gamedev/src/master/math ax.math] is an efficient computer graphics math library written in portable Common Lisp with an emphasis on performance and clean code.
 
 = Game Engines =
-* [https://github.com/HackerTheory/first-light First Light] *no description provided*
+* [https://github.com/HackerTheory/first-light First Light] Ambitious in-development game engine - currently not yet ready for production use, but getting there - help appreciated!
 * [https://github.com/Shirakumo/trial Trial] An in-development game engine with a strong focus on modularity and extensibility.
 * [https://github.com/vydd/sketch Sketch] is a Common Lisp environment for the creation of electronic art, visual design, game prototyping, game making, computer graphics, exploration of human-computer interaction and more. It is inspired by [https://processing.org/ Processing Language] and shares some of the API.
 * [http://xelf.me/ Xelf] is a simple 2D game engine written in Common Lisp.
