@@ -1,3 +1,6 @@
+### 2018
+* [Lisp Game Jam 2018](https://itch.io/jam/lisp-game-jam-2018)
+
 ### 2017
 * [October Lisp Game Jam](https://itch.io/jam/lisp-game-jam-2017-hard-mode)
 * [April Lisp Game Jam](https://itch.io/jam/lisp-game-jam-2017-easy-mode)
