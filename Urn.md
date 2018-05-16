@@ -22,3 +22,6 @@ $ urn main.lisp -o main
 $ love .
 ```
 Now your game is up and running!
+
+## Games
+- [Need for Seeds](https://tmw.itch.io/need-for-seeds), written for [Lisp Game Jam 2018](https://itch.io/jam/lisp-game-jam-2018)
