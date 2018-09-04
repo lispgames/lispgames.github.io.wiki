@@ -7,6 +7,7 @@
   * [ClojureScript](Clojurescript)
   * [Emacs Lisp](EmacsLisp)
   * [Urn](Urn)
+  * [Fennel](Fennel)
 
 * Non Lisp Specific Resources
   * [Assets](Assets)
