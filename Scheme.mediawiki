@@ -20,6 +20,9 @@ Want to learn Scheme? Check out [[Learning Scheme]].
 ** [http://www.pawfal.org/fluxus/ Fluxus], a 3D game engine for livecoding worlds into existence
 ** [[Racket gaming]] aims to make developing games within Racket more convenient
 
+* [https://github.com/cisco/ChezScheme ChezScheme]
+** [https://github.com/evilbinary/scheme-lib], an OpenGL-based library for games and gui engine
+
 === Games ===
 
 * [https://github.com/thomcc/W/downloads W]: Written in Racket in 72 hours for Ludum Dare 22
