@@ -10,6 +10,7 @@ Though it's very unlikely you'd be able to find enough free assets to make your 
 ** [http://game-icons.net/ game-icons.net]
 ** [https://archive.org/details/Sound_Effects], [https://archive.org/details/Sound_Effects_2]
 ** [http://www.kenney.nl/assets]
+** [http://www.sharetextures.com/]
 
 * Free Art Software
 ** [https://www.blender.org/ Blender, 3D Modelling]
