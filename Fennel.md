@@ -3,7 +3,7 @@ Like [Urn](Urn), Fennel is a lisp which compiles to Lua and is often used togeth
 * [official web site](https://fennel-lang.org)
 * [github](https://github.com/bakpakin/Fennel)
 
-Fennel also works natively with [TIC-80](https://tic.computer), a more retro pixel-art-focused gamedev platform. (At the time of this writing only when built from the master branch; versions 0.63 and older don't support it.)
+Fennel also works natively with [TIC-80](https://tic.computer), a more retro pixel-art-focused gamedev platform. You can see a [sample Fennel TIC game](https://p.hagelb.org/proton.tic.html) where you can press ESC -> close game -> ESC to see the source.
 
 ## Community
 
