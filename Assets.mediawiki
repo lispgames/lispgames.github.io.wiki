@@ -10,8 +10,9 @@ Though it's very unlikely you'd be able to find enough free assets to make your 
 ** [http://game-icons.net/ game-icons.net]
 ** [https://archive.org/details/Sound_Effects], [https://archive.org/details/Sound_Effects_2]
 ** [http://www.kenney.nl/assets]
-** [http://www.sharetextures.com/]
-** [https://cc0textures.com/]
+** [http://www.sharetextures.com/] high-res CC0 PBR textures
+** [https://cc0textures.com/] high-res CC0 PBR textures
+** [http://www.humus.name/index.php?page=Textures] CC3-by cube map environment textures
 
 * Free Art Software
 ** [https://www.blender.org/ Blender, 3D Modelling]
