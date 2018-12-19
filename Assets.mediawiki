@@ -13,6 +13,13 @@ Though it's very unlikely you'd be able to find enough free assets to make your 
 ** [http://www.sharetextures.com/] high-res CC0 PBR textures
 ** [https://cc0textures.com/] high-res CC0 PBR textures
 ** [http://www.humus.name/index.php?page=Textures] CC3-by cube map environment textures
+** [http://www.hdrlabs.com/sibl/archive.html] CC-NC-SA HDR IBL env maps
+** various graphics research model/data/texture archives, various licenses, some CC.
+*** [McGuire Computer Graphics Archive](http://casual-effects.com/data/index.html) models from graphics papers
+*** [Stanford CG Lab Data Archives](http://graphics.stanford.edu/data/) mostly "academic/research only"
+*** [GATech Large Geometric Models Archive](https://www.cc.gatech.edu/projects/large_models/) not sure about license
+*** [http://www.pauldebevec.com/Research/HDR/] HDR light probes/radiance maps, 'academic/non-commercial'
+*** [http://vgl.ict.usc.edu/Data/HighResProbes/] High res HDR light probes, unspecified but probably 'academic/non-commercial'
 
 * Free Art Software
 ** [https://www.blender.org/ Blender, 3D Modelling]
