@@ -2,7 +2,7 @@
 === Free Art & Audio Assets ===
 Though it's very unlikely you'd be able to find enough free assets to make your game from while keeping a consistent style, free art assets can be very handy as placeholders in your game to help give others (and yourself!) a glimpse of where the game is heading. It can be very hard to inspire people to the noble effort of a orphan cube, battling for justice and vengeance against the hoards of malevolent spheres!
 
-* Stock Art/Audio: 
+* Stock Art/Audio/Textures: 
 ** [http://lostgarden.com/labels/free%20game%20graphics.html LostGarden]
 ** [http://opengameart.org Open Game Art]
 ** [http://openclipart.org/tags/game OpenClipArt]
@@ -11,6 +11,7 @@ Though it's very unlikely you'd be able to find enough free assets to make your 
 ** [https://archive.org/details/Sound_Effects], [https://archive.org/details/Sound_Effects_2]
 ** [http://www.kenney.nl/assets]
 ** [http://www.sharetextures.com/]
+** [https://cc0textures.com/]
 
 * Free Art Software
 ** [https://www.blender.org/ Blender, 3D Modelling]
