@@ -3,7 +3,7 @@ Clojure is a modern dialect of Lisp that runs on the Java Virtual Machine. There
 * [http://clojure.org/ Clojure.org]
 
 === Frameworks ===
-* [https://github.com/oakes/play-cljc play-clcj] based on opengl and webgl
+* [https://github.com/oakes/play-cljc play-cljc] based on opengl and webgl
 * [https://github.com/arcadia-unity/Arcadia Arcadia] uses Clojure with the Unity game engine. Uses Clojure CLR
 
 === Games ===
