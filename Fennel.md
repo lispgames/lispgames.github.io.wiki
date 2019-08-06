@@ -14,6 +14,7 @@ The `#fennel` channel on Freenode is fairly active.
 * [Gravity: Fall](https://verma.itch.io/gravity-fall) (Lisp Game Jam Spring 2018)
 * [Frog Collect Cheese](https://cdaddr.itch.io/frog-collect-cheese) (Lisp Game Jam Spring 2018)
 * [EXO_encounter 667](https://technomancy.itch.io/exo-encounter-667) (Lisp Game Jam Spring 2018)
+* [Backpackless](https://awkravchuk.itch.io/backpackless) (GMTK Game Jam 2019)
 
 ## Example (LÖVE)
 
