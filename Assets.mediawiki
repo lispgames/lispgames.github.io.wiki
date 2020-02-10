@@ -14,14 +14,14 @@ Though it's very unlikely you'd be able to find enough free assets to make your 
 ** [https://cc0textures.com/] high-res CC0 PBR textures
 ** [http://www.humus.name/index.php?page=Textures] CC3-by cube map environment textures
 ** [http://www.hdrlabs.com/sibl/archive.html] CC-NC-SA HDR IBL env maps
+** [https://hdrihaven.com] high-res HDR env maps, cc0
+** [https://texturehaven.com/] high-res cc0 PBR textures
 ** various graphics research model/data/texture archives, various licenses, some CC.
 *** [http://casual-effects.com/data/index.html McGuire Computer Graphics Archive] models from graphics papers
 *** [http://graphics.stanford.edu/data/ Stanford CG Lab Data Archives] mostly "academic/research only"
 *** [https://www.cc.gatech.edu/projects/large_models/ GATech Large Geometric Models Archive] not sure about license
 *** [http://www.pauldebevec.com/Research/HDR/] HDR light probes/radiance maps, 'academic/non-commercial'
 *** [http://vgl.ict.usc.edu/Data/HighResProbes/] High res HDR light probes, unspecified but probably 'academic/non-commercial'
-*** [https://hdrihaven.com] high-res HDR env maps, cc0
-*** [https://texturehaven.com/] high-res cc0 PBR textures
 
 * Free Art Software
 ** [https://www.blender.org/ Blender, 3D Modelling]
