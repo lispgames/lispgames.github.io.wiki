@@ -20,6 +20,8 @@ Though it's very unlikely you'd be able to find enough free assets to make your 
 *** [https://www.cc.gatech.edu/projects/large_models/ GATech Large Geometric Models Archive] not sure about license
 *** [http://www.pauldebevec.com/Research/HDR/] HDR light probes/radiance maps, 'academic/non-commercial'
 *** [http://vgl.ict.usc.edu/Data/HighResProbes/] High res HDR light probes, unspecified but probably 'academic/non-commercial'
+*** [https://hdrihaven.com] high-res HDR env maps, cc0
+*** [https://texturehaven.com/] high-res cc0 PBR textures
 
 * Free Art Software
 ** [https://www.blender.org/ Blender, 3D Modelling]
