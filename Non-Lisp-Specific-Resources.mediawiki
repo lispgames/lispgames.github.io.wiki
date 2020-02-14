@@ -56,7 +56,6 @@ Also, please denote the year of the paper.
 
 === PBR ===
 
-http://www.frostbite.com/wp-content/uploads/2014/11/course_notes_moving_frostbite_to_pbr_v2.pdf
 http://blog.selfshadow.com/publications/s2013-shading-course/karis/s2013_pbs_epic_notes_v2.pdf
 
 === The Rendering Pipeline ===
@@ -68,10 +67,6 @@ This is still relevent today (2016)
 === Polygonization of Voxel Fields ===
 
 https://www.cs.rice.edu/~jwarren/papers/dmc.pdf a big improvement over marching cubes
-
-=== Tonemapping ===
-
-http://filmicgames.com/archives/75 really nice code samples for tonemapping
 
 == Thanks ==
 A big thank-you to all those who wrote the articles and compiled link pages (big shout out to ogre wiki also which has been the source for a load of the above)
