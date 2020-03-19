@@ -27,9 +27,9 @@ Games are made of math! The better grasp you have on how the maths works, the ea
 * [http://www.khanacademy.org/math/linear-algebra Khan Academy - Linear Algebra] This is not game orientated but a lot of what you learn here will be directly relevent to game programming. Also Khan's teaching style is excelent.
 * [http://www.euclideanspace.com/ Martin Baker's All-Inclusive Learning Site For 3D Math, Graphics, Physics, Computational Geometry, And More.] Includes topics on learning how to program games.
 * [http://www.gamedev.net/page/resources/_/technical/math-and-physics/a-simple-quaternion-based-camera-r1997A Simple Quaternion-based Camera]
-* [http://cxc.cfa.harvard.edu/mta/ASPECT/matrix_quat_faq/ Matrix and Quaternion FAQ]lots of info on matrix transformations & quaternion rotations. 
-* [https://pomax.github.io/bezierinfo/]A Primer on Bézier Curves
-* [https://www.geometrictools.com/Documentation/Documentation.html]lots of info on math for graphics
+* [http://cxc.cfa.harvard.edu/mta/ASPECT/matrix_quat_faq/ Matrix and Quaternion FAQ] lots of info on matrix transformations & quaternion rotations. 
+* [https://pomax.github.io/bezierinfo/] A Primer on Bézier Curves
+* [https://www.geometrictools.com/Documentation/Documentation.html] lots of info on math for graphics
 
 === Help! ===
 Although there isn't much lisp specific info in the sites below, many issues crop up in all languages so these are worth a gander.
