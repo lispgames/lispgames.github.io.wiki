@@ -11,6 +11,7 @@ Being a standardized language, it has several implementations. Popular choices f
 * [[Lispbuilder-SDL]] provides a set of bindings and Lispy abstractions for graphics, sound, input and other features. Uses SDL1 which is deprecated. See cl-sdl2 for an alternative. [''Stable''] [''STALLED'']
 * [https://github.com/lispgames/sdl2kit sdl2kit] is a utility kit for cl-sdl2 that provides something similar to GLUT, however, it's also geared at being useful for "real" applications or games.
 * [http://shinmera.github.io/qtools/ Qtools] Qtools provides an accessible and lispy interface to the Qt 4 GUI toolkit.
+* [https://github.com/resttime/cl-liballegro cl-liballegro] provides Common Lisp bindings for the Allegro5 game programming library.
 
 = Graphics =
 
