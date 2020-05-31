@@ -8,6 +8,7 @@
 * [http://sourceware.org/xconq/ Xconq] is a free strategy game that uses GDL (a declarative Lisp-like syntax) to define its war scenarios.
 * [[Common Worm]]
 * [[Starwar]]
+* [https://github.com/ryukinix/trivial-snake trivial-snake] is a snake clone game written in Common Lisp using trivial-gamekit.
 
 === Proprietary ===
 Some games written using lisp-family languages.
