@@ -70,6 +70,7 @@ Being a standardized language, it has several implementations. Popular choices f
 * [https://github.com/borodust/trivial-gamekit trivial-gamekit] is an easy-to-use framework for making simple 2D games.
 * [http://xelf.me/ Xelf] is a simple 2D game engine written in Common Lisp.
 * [https://github.com/raysan5/raylib Raylib] is a simple and easy-to-use library to enjoy videogames programming with [https://github.com/raysan5/raylib/blob/master/BINDINGS.md Common Lisp bindings]
+* [https://github.com/gregcman/sucle sucle] is a voxel game engine
 * [https://bitbucket.org/elliottslaughter/blackthorn-engine blackthorn] [''STALLED'']
 * [https://github.com/orthecreedence/ghostie ghostie] [''STALLED'']
 * [http://code.google.com/p/lisp-game-engine/ lisp-game-engine] [''STALLED'']
