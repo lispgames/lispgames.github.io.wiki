@@ -14,7 +14,7 @@ We've been updating the wiki to make it a more comprehensive resource for the Li
 [[Why use Lisp for games?]]
 
 === Community ===
-* IRC: chat.freenode.net #lispgames #lisp #scheme #racket
+* IRC: #lispgames, #lisp, #scheme, #racket channels at https://libera.chat network 
 * [http://twitter.com/lispgames lispgames on Twitter]
 
 
