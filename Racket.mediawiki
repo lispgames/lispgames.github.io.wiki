@@ -1,4 +1,6 @@
+Racket has a bunch of resources at
 
+https://github.com/racket/racket/wiki/Game-Development
 
 * [http://racket-lang.org/ Racket]
 ** [http://docs.racket-lang.org/sgl/index.html 3D OpenGL documentation]
