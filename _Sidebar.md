@@ -3,6 +3,7 @@
 * Resources by dialect
   * [Common Lisp](Common-Lisp)
   * [Scheme](Scheme)
+  * [Racket](Racket)
   * [Clojure](Clojure)
   * [ClojureScript](Clojurescript)
   * [Emacs Lisp](EmacsLisp)
