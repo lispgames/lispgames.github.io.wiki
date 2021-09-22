@@ -14,11 +14,7 @@ Want to learn Scheme? Check out [[Learning Scheme]].
 ** [http://www.nongnu.org/gzochi/ Gzochi], a framework for developing MMO-games
 ** [https://gitorious.org/guile-figl Foreign Interface to OpenGL "guile-figl"] (dead link)
 
-* [http://racket-lang.org/ Racket]
-** [http://docs.racket-lang.org/sgl/index.html 3D OpenGL documentation]
-** [https://github.com/jeapostrophe/pict3d Pict3D], a 3D engine with a purely functional API
-** [http://www.pawfal.org/fluxus/ Fluxus], a 3D game engine for livecoding worlds into existence
-** [[Racket gaming]] aims to make developing games within Racket more convenient
+* [[Racket]]
 
 * [https://github.com/cisco/ChezScheme ChezScheme]
 ** [https://github.com/evilbinary/scheme-lib], an OpenGL-based library for games and gui engine
