@@ -15,7 +15,6 @@ Want to learn Scheme? Check out [[Learning Scheme]].
 ** [https://gitorious.org/guile-figl Foreign Interface to OpenGL "guile-figl"] (dead link)
 
 * [[Racket]]
-** [https://www.pawfal.org/fluxus/ Fluxus], a 3D game engine for livecoding worlds into existence.
 
 * [https://github.com/cisco/ChezScheme ChezScheme]
 ** [https://github.com/evilbinary/scheme-lib], an OpenGL-based library for games and gui engine
