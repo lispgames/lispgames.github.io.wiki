@@ -1,3 +1,7 @@
+### 2023
+* [Spring Lisp Game Jam 2023](https://itch.io/jam/spring-lisp-game-jam-2023)
+### 2022
+* [Lisp Game Jam 2022](https://itch.io/jam/lisp-game-jam-2022)
 ### 2021
 * [Autumn Lisp Game Jam 2021](https://itch.io/jam/autumn-lisp-game-jam-2021)
 * [Spring Lisp Game Jam 2021](https://itch.io/jam/spring-lisp-game-jam-2021)
