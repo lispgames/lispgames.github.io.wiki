@@ -9,6 +9,7 @@
 * [[Common Worm]]
 * [[Starwar]]
 * [https://github.com/ryukinix/trivial-snake trivial-snake] is a snake clone game written in Common Lisp using trivial-gamekit.
+* [https://github.com/VitoVan/pelusica/ Pelúsica] is a 2D action music game that is available on Linux, macOS, Windows and in the browser.
 
 === Proprietary ===
 Some games written using lisp-family languages.
