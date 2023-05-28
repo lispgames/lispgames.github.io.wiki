@@ -17,5 +17,6 @@ Some games written using lisp-family languages.
 * [https://featurecreeps.itch.io/corpsewizard The Death of the Corpse Wizard] is a contemporary, arcade paced, single screen, arena strategy game written almost 100% in Scheme, using [http://www.lambdanative.org/ LambdaNative]. 
 * [http://en.wikipedia.org/wiki/Abuse_%28video_game%29 Abuse] was a great action game that used Lisp for scripting its game logic.
 * Jak and Daxter (Naughty Dog) was apparently partly written in a custom Lisp dialect called [http://en.wikipedia.org/wiki/Game_Oriented_Assembly_Lisp GOAL]. See also this [http://c2.com/cgi/wiki?LispInJakAndDaxter C2 wiki page on LispInJakAndDaxter]
+* Naughty Dog has used [https://racket-lang.org Racket] in several of their video games: [http://cufp.org/conference/sessions/2011/functional-mzscheme-dsls-game-development Functional mzScheme DSLs in Game Development(CUFP 2011)]
 * [[Farmageddon]]
 * [https://itunes.apple.com/ca/app/typing-common-lisp-edition/id1202707132 Typing - Common Lisp Edition] and its [https://www.youtube.com/watch?v=y7zr8oMfQT4 demo]
