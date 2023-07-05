@@ -1,9 +1,28 @@
 https://github.com/lispgames/lispgames.github.io/wiki/Lisp-Game-Jams
+* DONE 2022 Lisp Jam
+https://itch.io/jam/lisp-game-jam-2022
+|  # | Name                     | Url                                              | Language           | Source                                                |
+|----+--------------------------+--------------------------------------------------+--------------------+-------------------------------------------------------|
+|  1 | Frozen Horizon           | https://alexjgriffith.itch.io/frozen-horizon     | Fennel/Love2d      | https://gitlab.com/alexjgriffith/frozen-horizon       |
+|  2 | ctga                     | https://dawranliou.itch.io/ctga                  | Fennel/Love2d      | https://github.com/dawranliou/ctga                    |
+|  3 | Composure                | https://eutro.itch.io/composure                  | Racket/Godot       | https://github.com/eutro/composure                    |
+|    |                          |                                                  |                    | https://github.com/eutro/gdlisp                       |
+|  4 | Rhombihexadeltille game  | https://gleefre.itch.io/rhombihexadeltille-game  | Common Lisp/Sketch | https://github.com/Gleefre/rhombihexadeltille         |
+|  5 | sokobelt                 | https://technomancy.itch.io/sokobelt             | Fennel/Love2d      | https://codeberg.org/technomancy/lisp-jam-2022        |
+|  6 | Calculate to Jump!       | https://sinofp.itch.io/calculate-to-jump         | Fennel/Love2d      | https://github.com/sinofp/calculate-to-jump           |
+|  7 | The Lisper               | https://kigendev.itch.io/the-lisper              | Fennel/Love2d      | https://github.com/kno3comma14/the-lisper             |
+|  8 | Wake Up                  | https://ekaitz-zarraga.itch.io/wake-up           | Guile              | http://git.elenq.tech/wake-up                         |
+|  9 | Icy Dreams               | https://spazzylemons.itch.io/icy-dreams          | Common Lisp/RayLib | https://github.com/spazzylemons/icy-dreams            |
+| 10 | Meanie Mosh              | https://icefoz.itch.io/meanie-mosh               | Fennel/TIC80       | https://hg.sr.ht/~icefox/algj2022                     |
+| 11 | turbo-generic-brawl-3000 | https://yeikoff.itch.io/turbo-generic-brawl-3000 | Fennel/Love2d      | https://git.sr.ht/~jiglesias/turbo-generic-brawl-3000 |
+| 12 | Marad                    | https://thrig.itch.io/marad                      | Common Lisp/SDL    | on itch.io                                            |
+| 13 | Hojo                     | https://cirno-ne-baka.itch.io/hojo               | Racket             | https://git.sr.ht/~dum-dum/hojo                       |
+| 14 | Metabolize!              | https://harebrained.itch.io/metabolize           | Guile              | on itch.io                                            |
 * DONE 2021 Lisp Jam Spring
   https://itch.io/jam/spring-lisp-game-jam-2021
 |  # | Name                      | Url                                              | Language      | Source                                                            |
-|  1 | Space Dwarf               | https://alexjgriffith.itch.io/space-dwarf        | Fennel        | https://gitlab.com/alexjgriffith/space-dwarf                      |
 |----+---------------------------+--------------------------------------------------+---------------+-------------------------------------------------------------------|
+|  1 | Space Dwarf               | https://alexjgriffith.itch.io/space-dwarf        | Fennel        | https://gitlab.com/alexjgriffith/space-dwarf                      |
 |  2 | Ssss Expressions          | https://kimbsy.itch.io/ssss-expressions          | Clojure       | https://github.com/Kimbsy/ssss-expressions                        |
 |  3 | Butterfly Effect          | https://alloy-d.itch.io/butterfly-effect         | Fennel        | https://git.sr.ht/~awl/games/tree/trunk/item/butterfly-effect.fnl |
 |  4 | soko                      | https://equaspace.itch.io/soko                   | Fennel        | on itch.io                                                        |
@@ -105,6 +124,28 @@ https://github.com/lispgames/lispgames.github.io/wiki/Lisp-Game-Jams
 | 24 | Deathpong                       | https://zuluinuoe.itch.io/deathpong                    | Common Lisp | on itch.io                                        |
 | 25 | Vintage                         | https://sjl.itch.io/vintage                            | Common Lisp | on itch.io                                        |
 | 26 | Stupid snake game               | https://porky11.itch.io/stupid-snake-game              | ?           | on itch.io                                        |
+* DONE 2017 Lisp Jam (Hard Mode)
+https://itch.io/jam/lisp-game-jam-2017-hard-mode
+| # | Name                       | URL                                                  | Language          | Source                               |
+|---+----------------------------+------------------------------------------------------+-------------------+--------------------------------------|
+| 1 | In the Real of Dark Forces | https://bourbaki.itch.io/in-the-realm-of-dark-forces | Common Lisp/Bodge | on itch.io                           |
+| 2 | NOTALONE                   | https://borodust.itch.io/notalone                    | Common Lisp/Bodge | https://github.com/borodust/notalone |
+| 3 | Dark Planets               | https://porky11.itch.io/dark-planets                 | Common Lisp/CEPL  | on itch.io                           |
+| 4 | B@TTY                      | https://sjl.itch.io/batty                            | Common Lisp       | https://github.com/sjl/batty         |
+* DONE 2017 Lisp Jam (Easy Mode)
+https://itch.io/jam/lisp-game-jam-2017-easy-mode
+| # | Name                     | URL                                              | Language         | Source                                         |
+|---+--------------------------+--------------------------------------------------+------------------+------------------------------------------------|
+| 1 | Ninja Sphere             | https://rpav.itch.io/ninja-sphere                | Common Lisp      | https://github.com/rpav/ninja-sphere           |
+|   |                          |                                                  |                  | https://github.com/rpav/cl-gamekernel          |
+| 2 | Sheeps!                  | https://temporal.itch.io/sheeps                  | Common Lisp      | https://github.com/TeMPOraL/lispjam-2017-04    |
+|   |                          |                                                  |                  | https://github.com/TeMPOraL/parendeck2d        |
+| 3 | Physical Fight Prototype | https://porky11.itch.io/physical-fight-prototype | Common Lisp      | https://gitlab.com/porky11/wog-cl              |
+| 4 | Mortar Combat            | https://borodust.itch.io/mortar-combat           | Common Lisp      | https://github.com/borodust/mortar-combat      |
+| 5 | The Keep                 | https://retrogradeorbit.itch.io/the-keep         | ClojureScript    | https://github.com/retrogradeorbit/thekeep     |
+| 6 | Baller                   | https://prodge.itch.io/baller                    | ClojureScript    | https://github.com/Prodge/baller               |
+| 7 | Schemer Kings            | https://druid-of-luhn.itch.io/schemer-kings      | Scheme           | https://gitlab.com/Druid-of-Luhn/schemer-kings |
+| 8 | Nightmare                | https://orangeshark.itch.io/nightmare            | Common Lisp/Xelf | on itch.io?                                    |
 * DONE 2016 Lisp Jam January
   https://itch.io/jam/january-2016-lisp-game-jam/
 | Name               | URL                                             | Language                | Source                                                                         |
