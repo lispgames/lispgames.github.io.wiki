@@ -1,4 +1,39 @@
 https://github.com/lispgames/lispgames.github.io/wiki/Lisp-Game-Jams
+* DONE 2023 Lisp Jam
+https://itch.io/jam/spring-lisp-game-jam-2023/results
+https://itch.io/jam/spring-lisp-game-jam-2023/topic/2907110/games-by-language
+|  # | Name                                   | Url                                                           | Language                | Source                                                                           |
+|----+----------------------------------------+---------------------------------------------------------------+-------------------------+----------------------------------------------------------------------------------|
+|  1 | Bunny Buddies                          | https://alexjgriffith.itch.io/bunny-buddies                   | Fennel/Love2d           | https://gitlab.com/alexjgriffith/battlin-bunnies                                 |
+|  1 | Shelter Creek                          | https://dawranliou.itch.io/shelter-creek                      | Fennel/Love2d           | https://github.com/dawranliou/shelter-creek                                      |
+|  3 | Sandpipers                             | https://grinky.itch.io/sandpipers                             | Clojure                 | https://github.com/Kimbsy/quip                                                   |
+|  4 | Super Rogue                            | https://aliasing.itch.io/super-rogue                          | Fennel/Love2d           | https://github.com/bismuthsoft/super_rogue                                       |
+|  5 | Disastrous Flying Critters             | https://therabidbanana.itch.io/disastrous-flying-critters     | Fennel/TIC80            | https://github.com/therabidbanana/tic-games/blob/main/dfc.fnl                    |
+|  6 | Eval-em-up!                            | https://cloudrac3r.itch.io/eval-em-up                         | Racket/RayLib           | https://github.com/cloudrac3r/eval-em-up                                         |
+|  7 | The Maze and Lost Cat                  | https://vitovan.itch.io/maze                                  | Common Lisp/CALM        | https://github.com/VitoVan/lisp-game-jam-2023                                    |
+|  8 | JOVIAN_encounter41                     | https://technomancy.itch.io/jovian-encounter-41               | Fennel/Taverner         | https://git.sr.ht/~technomancy/jovian-encounter-41                               |
+|  9 | Falldown                               | https://fosskers.itch.io/falldown                             | Fennel/TIC80            | https://git.sr.ht/~fosskers/simple-tic80-games/tree/master/item/falldown.fnl     |
+| 10 | Thirteen Letters                       | https://jaredkrinke.itch.io/13l                               | Common Lisp/ParenScript | https://github.com/jaredkrinke/thirteen-letters                                  |
+| 11 | Apple                                  | https://acdw.itch.io/apple                                    | Chicken/yolk            | https://git.acdw.net/apple/                                                      |
+| 12 | bee                                    | https://ekaitz-zarraga.itch.io/bee                            | Kawa/JavaSwing          | on itch.io                                                                       |
+| 13 | Thoughtbound                           | https://awkravchuk.itch.io/thoughtbound                       | Common Lisp/Allegro     | https://github.com/lockie/lisp-jam-spring-2023                                   |
+| 14 | Fantasary                              | https://cwebber.itch.io/fantasary                             | Guile/Globlins          | https://gitlab.com/spritely/fantasary                                            |
+| 15 | Reflected Pong                         | https://origamisword.itch.io/reflected-pong                   | Carp/Nene               | https://github.com/Andre-LA/nene/blob/add-carp/examples/carp/reflected_pong.carp |
+| 16 | sparXline                              | https://oofoe.itch.io/sparxline                               | Racket/Urlang/three.js  | https://hg.sr.ht/~oofoe/sparxline                                                |
+| 17 | InterLisp Fifteen Puzzle               | https://pixel-outlaw.itch.io/interlisp-fifteen-puzle          | Interlisp               | ?                                                                                |
+| 18 | Super Bloom                            | https://davexunit.itch.io/super-bloom                         | Guile/Chickadee         | https://git.dthompson.us/spring-lisp-game-jam-2023.git/                          |
+| 19 | cl-powder                              | https://sleepycatgirl.itch.io/cl-powder                       | Common Lisp/RayLib      | on itch.io                                                                       |
+| 20 | Spooks-be-gone                         | https://actuallyalys.itch.io/spooks-be-gone-llc               | Fennel/Love2d           | on itch.io                                                                       |
+| 21 | Wireworld                              | https://terpri.itch.io/wireworld                              | Guile/Wasm-4            | on itch.io                                                                       |
+| 22 | Yet Another Pacman Clone               | https://snake84.itch.io/ya-pacman-clone                       | WISP/RayLib/EmScript    | on itch.io                                                                       |
+| 23 | Bleach Drinking Simulator Color Deluxe | https://duuqnd.itch.io/bleach-drinking-simulator-color-deluxe | Common Lisp/GLFW        | on itch.io                                                                       |
+| 24 | Waller                                 | https://gleefre.itch.io/waller                                | Common Lisp/Sketch      | https://github.com/Gleefre/waller                                                |
+| 25 | Magnetic Trek                          | https://etenil.itch.io/magnetic-trek                          | Chicken/SDL             | https://gitlab.com/guillaume54/lisp-game-jam-23                                  |
+| 26 | XCB Boomshine                          | https://wasamasa.itch.io/xcb-boomshine                        | Elisp                   | https://depp.brause.cc/xcb-boomshine/                                            |
+| 27 | turbo-generic-forest-adventure         | https://yeikoff.itch.io/turbo-generic-forest-adventure        | Fennel/Love2d           | https://git.sr.ht/~jiglesias/turbo-generic-forest-adventure                      |
+| 28 | Breakfast Shock Unfinished Edition     | https://sodaplayer.itch.io/breakfast-shock-slgj-edition       | Fennel/TIC80            | https://git.sr.ht/~soda/breakfast-shock                                          |
+| 29 | jam-no-theme                           | https://lispy-gopher-show.itch.io/jam-no-theme                | Common Lisp/ECL         | on itch.io                                                                       |
+| 30 | Little Spark                           | https://ipkcle.itch.io/little-spark                           | Common Lisp/Trial       | on itch.io                                                                       |
 * DONE 2022 Lisp Jam
 https://itch.io/jam/lisp-game-jam-2022
 |  # | Name                     | Url                                              | Language           | Source                                                |
@@ -20,64 +55,105 @@ https://itch.io/jam/lisp-game-jam-2022
 | 14 | Metabolize!              | https://harebrained.itch.io/metabolize           | Guile              | on itch.io                                            |
 * DONE 2021 Lisp Jam Spring
   https://itch.io/jam/spring-lisp-game-jam-2021
-|  # | Name                      | Url                                              | Language      | Source                                                            |
-|----+---------------------------+--------------------------------------------------+---------------+-------------------------------------------------------------------|
-|  1 | Space Dwarf               | https://alexjgriffith.itch.io/space-dwarf        | Fennel        | https://gitlab.com/alexjgriffith/space-dwarf                      |
-|  2 | Ssss Expressions          | https://kimbsy.itch.io/ssss-expressions          | Clojure       | https://github.com/Kimbsy/ssss-expressions                        |
-|  3 | Butterfly Effect          | https://alloy-d.itch.io/butterfly-effect         | Fennel        | https://git.sr.ht/~awl/games/tree/trunk/item/butterfly-effect.fnl |
-|  4 | soko                      | https://equaspace.itch.io/soko                   | Fennel        | on itch.io                                                        |
-|  5 | Liquid Runner II          | https://technomancy.itch.io/liquid-runner-ii     | Fennel        | https://github.com/BreonKnight/Liquid-Runner-II                   |
-|  6 | fnbling in the dark       | https://almerc.itch.io/fnbling-in-the-dark       | Clojure       | https://github.com/Almerc/fnbling-in-the-dark                     |
-|  7 | Evaluation Order          | https://eutro.itch.io/evaluation-order           | ClojureScript | https://github.com/eutro/evaluation-order/                        |
-|  8 | Spirited                  | https://dawranliou.itch.io/spirited              | Fennel        | https://github.com/dawranliou/spirited/                           |
-|  9 | Pyramid Escape            | https://cblop.itch.io/pyramid-escape             | ClojureScript | https://github.com/cblop/pyramid-escape                           |
-| 10 | The Test Subject          | https://davexunit.itch.io/the-test-subject       | Scheme        | https://git.dthompson.us/spring-lisp-game-jam-2021.git/           |
-| 11 | Zode-Trip                 | https://oofoe.itch.io/zodetrip                   | Racket        | on itch.io                                                        |
-| 12 | Mecha Flight              | https://cardinal-studio.itch.io/mecha-flight     | Fennel        | ????                                                              |
-| 13 | zonquerer                 | https://adeht.itch.io/zonquerer                  | Common Lisp   | https://github.com/death/zonquerer                                |
-| 14 | Bleach Drinking Simulator | https://duuqnd.itch.io/bleach-drinking-simulator | Common Lisp?  | on itch.io                                                        |
-| 15 | Birb                      | https://torkut.itch.io/birb                      | Scheme        | https://github.com/kierros/birb                                   |
-| 16 | 8-Bitsy                   | https://spindleyq.itch.io/8-bitsy                | Fennel        | https://bitbucket.org/SpindleyQ/honeylisp/src/main/               |
-| 17 | dystopia.el               | https://liliana-prikler.itch.io/el-dystopia      | Elisp         | https://gitlab.com/lilyp/dystopia.el                              |
+|  # | Name                      | Url                                              | Language              | Source                                                            |
+|----+---------------------------+--------------------------------------------------+-----------------------+-------------------------------------------------------------------|
+|  1 | Space Dwarf               | https://alexjgriffith.itch.io/space-dwarf        | Fennel                | https://gitlab.com/alexjgriffith/space-dwarf                      |
+|  2 | Ssss Expressions          | https://kimbsy.itch.io/ssss-expressions          | Clojure/Quip          | https://github.com/Kimbsy/ssss-expressions                        |
+|  3 | Butterfly Effect          | https://alloy-d.itch.io/butterfly-effect         | Fennel                | https://git.sr.ht/~awl/games/tree/trunk/item/butterfly-effect.fnl |
+|  4 | soko                      | https://equaspace.itch.io/soko                   | Fennel                | on itch.io                                                        |
+|  5 | Liquid Runner II          | https://technomancy.itch.io/liquid-runner-ii     | Fennel                | https://github.com/BreonKnight/Liquid-Runner-II                   |
+|  6 | fnbling in the dark       | https://almerc.itch.io/fnbling-in-the-dark       | Clojure/Quil          | https://github.com/Almerc/fnbling-in-the-dark                     |
+|  7 | Evaluation Order          | https://eutro.itch.io/evaluation-order           | ClojureScript/Reagent | https://github.com/eutro/evaluation-order/                        |
+|  8 | Spirited                  | https://dawranliou.itch.io/spirited              | Fennel                | https://github.com/dawranliou/spirited/                           |
+|  9 | Pyramid Escape            | https://cblop.itch.io/pyramid-escape             | ClojureScript/Threejs | https://github.com/cblop/pyramid-escape                           |
+| 10 | The Test Subject          | https://davexunit.itch.io/the-test-subject       | Scheme                | https://git.dthompson.us/spring-lisp-game-jam-2021.git/           |
+| 11 | Zode-Trip                 | https://oofoe.itch.io/zodetrip                   | Racket                | on itch.io                                                        |
+| 12 | Mecha Flight              | https://cardinal-studio.itch.io/mecha-flight     | Fennel                | ????                                                              |
+| 13 | zonquerer                 | https://adeht.itch.io/zonquerer                  | Common Lisp           | https://github.com/death/zonquerer                                |
+| 14 | Bleach Drinking Simulator | https://duuqnd.itch.io/bleach-drinking-simulator | Common Lisp?          | on itch.io                                                        |
+| 15 | Birb                      | https://torkut.itch.io/birb                      | Scheme                | https://github.com/kierros/birb                                   |
+| 16 | 8-Bitsy                   | https://spindleyq.itch.io/8-bitsy                | Fennel                | https://bitbucket.org/SpindleyQ/honeylisp/src/main/               |
+| 17 | dystopia.el               | https://liliana-prikler.itch.io/el-dystopia      | Elisp                 | https://gitlab.com/lilyp/dystopia.el                              |
 * DONE 2020 Lisp Jam Autumn
   https://itch.io/jam/autumn-lisp-game-jam-2020
-| # | Name                | URL                                                 | Language      | Source                                                  |
-|---+---------------------+-----------------------------------------------------+---------------+---------------------------------------------------------|
-| 1 | Down Sheep          | https://alexjgriffith.itch.io/downsheep             | Fennel        | https://gitlab.com/alexjgriffith/downsheep              |
-| 2 | Orbomancy           | https://selfsame.itch.io/orbomancy                  | Clojure       | https://notabug.org/selfsame/orbomancy/                 |
-| 3 | Spilljackers        | https://technomancy.itch.io/spilljackers            | Fennel        | https://git.sr.ht/~technomancy/spilljackers             |
-| 4 | Junior Witch High   | https://oofoe.itch.io/witchy                        | Racket        | on itch.io?                                             |
-| 5 | Dynamically Typed   | https://kimbsy.itch.io/dynamically-typed            | Clojure       | https://github.com/Kimbsy/dynamically-typed             |
-| 6 | Kutyagumi           | https://eutro.itch.io/kutyagumi                     | ClojureScript | https://github.com/eutro/kutyagumi                      |
-| 7 | Yahtzee adventures  | https://cereale.itch.io/yahtzee-adventure           | Fennel        | https://gitlab.com/Cereale/lisp-jamp-2020/-/tree/master |
-| 8 | The Tragedy of Eiko | https://liliana-prikler.itch.io/the-tragedy-of-eiko | Scheme        | https://gitlab.com/lilyp/tsukundere                     |
+| # | Name                | URL                                                 | Language            | Source                                                  |
+|---+---------------------+-----------------------------------------------------+---------------------+---------------------------------------------------------|
+| 1 | Down Sheep          | https://alexjgriffith.itch.io/downsheep             | Fennel              | https://gitlab.com/alexjgriffith/downsheep              |
+| 2 | Orbomancy           | https://selfsame.itch.io/orbomancy                  | Clojure/Godot       | https://notabug.org/selfsame/orbomancy/                 |
+| 3 | Spilljackers        | https://technomancy.itch.io/spilljackers            | Fennel              | https://git.sr.ht/~technomancy/spilljackers             |
+| 4 | Junior Witch High   | https://oofoe.itch.io/witchy                        | Racket              | on itch.io?                                             |
+| 5 | Dynamically Typed   | https://kimbsy.itch.io/dynamically-typed            | Clojure/Quip        | https://github.com/Kimbsy/dynamically-typed             |
+| 6 | Kutyagumi           | https://eutro.itch.io/kutyagumi                     | ClojureScript/LWJGL | https://github.com/eutro/kutyagumi                      |
+| 7 | Yahtzee adventures  | https://cereale.itch.io/yahtzee-adventure           | Fennel              | https://gitlab.com/Cereale/lisp-jamp-2020/-/tree/master |
+| 8 | The Tragedy of Eiko | https://liliana-prikler.itch.io/the-tragedy-of-eiko | Scheme              | https://gitlab.com/lilyp/tsukundere                     |
 * DONE 2020 Lisp Jam Spring
   https://itch.io/jam/spring-lisp-game-jam-2020
-|  # | Name                        | URL                                                  | Language    | Source                                                        |
-|----+-----------------------------+------------------------------------------------------+-------------+---------------------------------------------------------------|
-|  1 | Amethyst Waters             | https://stefandevai.itch.io/amethyst-waters          | Fennel      | https://github.com/stefandevai/amethyst-waters                |
-|  2 | Apocalypse Meow             | https://alexjgriffith.itch.io/apocalypse-meow        | Fennel      | https://gitlab.com/alexjgriffith/apocalypse-meow              |
-|  3 | Tremendous Quest IV         | https://technomancy.itch.io/tremendous-quest-iv      | Fennel      | https://git.sr.ht/~technomancy/tremendous-quest-iv            |
-|  4 | Lambda-hoy!                 | https://kimbsy.itch.io/lambda-hoy                    | Clojure     | https://github.com/Kimbsy/lambdahoy                           |
-|  5 | Vermin Cleanse: On The Edge | https://borodust.itch.io/vermin-cleanse-on-the-edge  | Common Lisp | https://gitlab.com/borodust/decent-game                       |
-|  6 | Darkness Looming: The Dawn  | https://awkravchuk.itch.io/darkness-looming-the-dawn | Common Lisp | https://gitlab.com/lockie/darkness-looming-the-dawn           |
-|  7 | Such Is Life                | https://defun.itch.io/such-is-life                   | Common Lisp | https://github.com/alexpalade/such-is-life                    |
-|  8 | Wet Dog                     | https://the-ice-shelf.itch.io/wet-dog                | Fennel      | https://github.com/teesloane/wet-dog-tic-80                   |
-|  9 | Compile                     | ???                                                  | Clojure     | ???                                                           |
-| 10 | Bugs                        | https://travv0.itch.io/bugs                          | Fennel      | https://github.com/travv0/lisp-game-jam-2020-spring           |
-| 11 | Office Story                | https://teonistor.itch.io/office-story               | Racket      | https://github.com/teonistor/office-story                     |
-| 12 | lacrida                     | https://thrig.itch.io/lacrida                        | Common Lisp | https://github.com/thrig/lacrida                              |
-| 13 | Flee the Deep               | https://crunchdef.itch.io/flee-the-deep              | Common Lisp | https://github.com/mhitchman/ftd                              |
-| 14 | xenoamob                    | https://ergodicbreak.itch.io/xenoamob                | Fennel      | https://github.com/ergodicbreak/xenoamob                      |
-| 15 | Your parents parentheses    | https://arnebab.itch.io/your-parents-parentheses     | Scheme      | on itch.io                                                    |
-| 16 | asteroids-blobs             | https://dcsw.itch.io/asteroid-blobs                  | Racket      | on itch.io                                                    |
-| 17 | Colombia Tribal             | https://davd33.itch.io/colombia-tribal               | Common Lisp | on itch.io                                                    |
-| 18 | Worpt                       | https://chewbranca.itch.io/worpt                     | Fennel      | https://chewbranca.com/dir?ci=96d35b5c69a173eb&name=src/worpt |
-| 19 | Stem+SPARK                  | https://oofoe.itch.io/steamspark                     | Racket      | on itch.io                                                    |
-| 20 | Medieval Battle             | https://uso.itch.io/medieval-battle                  | Scheme      | https://github.com/cosmo-ray/medieval_battle                  |
-| 21 | Sokob-Ant                   | https://monokrit.itch.io/sokob-ant                   | Common Lisp | https://github.com/eulcey/SokobAnt                            |
-| 22 | Battle City Remake          | https://isshiki.itch.io/battle-city-remake           | Lua         | https://github.com/hayyp/battle-city-remake                   |
+|  # | Name                        | URL                                                  | Language     | Source                                                        |
+|----+-----------------------------+------------------------------------------------------+--------------+---------------------------------------------------------------|
+|  1 | Amethyst Waters             | https://stefandevai.itch.io/amethyst-waters          | Fennel       | https://github.com/stefandevai/amethyst-waters                |
+|  2 | Apocalypse Meow             | https://alexjgriffith.itch.io/apocalypse-meow        | Fennel       | https://gitlab.com/alexjgriffith/apocalypse-meow              |
+|  3 | Tremendous Quest IV         | https://technomancy.itch.io/tremendous-quest-iv      | Fennel       | https://git.sr.ht/~technomancy/tremendous-quest-iv            |
+|  4 | Lambda-hoy!                 | https://kimbsy.itch.io/lambda-hoy                    | Clojure      | https://github.com/Kimbsy/lambdahoy                           |
+|  5 | Vermin Cleanse: On The Edge | https://borodust.itch.io/vermin-cleanse-on-the-edge  | Common Lisp  | https://gitlab.com/borodust/decent-game                       |
+|  6 | Darkness Looming: The Dawn  | https://awkravchuk.itch.io/darkness-looming-the-dawn | Common Lisp  | https://gitlab.com/lockie/darkness-looming-the-dawn           |
+|  7 | Such Is Life                | https://defun.itch.io/such-is-life                   | Common Lisp  | https://github.com/alexpalade/such-is-life                    |
+|  8 | Wet Dog                     | https://the-ice-shelf.itch.io/wet-dog                | Fennel       | https://github.com/teesloane/wet-dog-tic-80                   |
+|  9 | Compile                     | ???                                                  | Clojure/Quil | ???                                                           |
+| 10 | Bugs                        | https://travv0.itch.io/bugs                          | Fennel       | https://github.com/travv0/lisp-game-jam-2020-spring           |
+| 11 | Office Story                | https://teonistor.itch.io/office-story               | Racket       | https://github.com/teonistor/office-story                     |
+| 12 | lacrida                     | https://thrig.itch.io/lacrida                        | Common Lisp  | https://github.com/thrig/lacrida                              |
+| 13 | Flee the Deep               | https://crunchdef.itch.io/flee-the-deep              | Common Lisp  | https://github.com/mhitchman/ftd                              |
+| 14 | xenoamob                    | https://ergodicbreak.itch.io/xenoamob                | Fennel       | https://github.com/ergodicbreak/xenoamob                      |
+| 15 | Your parents parentheses    | https://arnebab.itch.io/your-parents-parentheses     | Scheme       | on itch.io                                                    |
+| 16 | asteroids-blobs             | https://dcsw.itch.io/asteroid-blobs                  | Racket       | on itch.io                                                    |
+| 17 | Colombia Tribal             | https://davd33.itch.io/colombia-tribal               | Common Lisp  | on itch.io                                                    |
+| 18 | Worpt                       | https://chewbranca.itch.io/worpt                     | Fennel       | https://chewbranca.com/dir?ci=96d35b5c69a173eb&name=src/worpt |
+| 19 | Stem+SPARK                  | https://oofoe.itch.io/steamspark                     | Racket       | on itch.io                                                    |
+| 20 | Medieval Battle             | https://uso.itch.io/medieval-battle                  | Scheme       | https://github.com/cosmo-ray/medieval_battle                  |
+| 21 | Sokob-Ant                   | https://monokrit.itch.io/sokob-ant                   | Common Lisp  | https://github.com/eulcey/SokobAnt                            |
+| 22 | Battle City Remake          | https://isshiki.itch.io/battle-city-remake           | Lua          | https://github.com/hayyp/battle-city-remake                   |
 
+* DONE 2019 Lisp Jam Autumn
+https://itch.io/jam/autumn-lisp-game-jam-2019/results
+|  # | Name                         | URL                                                  | Language           | Source                                                                               |
+|----+------------------------------+------------------------------------------------------+--------------------+--------------------------------------------------------------------------------------|
+|  1 | Energize!                    | https://technomancy.itch.io/energize                 | Fennel/Love2d      | https://github.com/noisesmith/energize                                               |
+|  2 | moppu                        | https://sarge.itch.io/moppu                          | Common Lisp/Bodge  | https://github.com/srcnalt/moppu                                                     |
+|  3 | Welcome Home SunSun          | https://alexjgriffith.itch.io/welcome-home-sunsun    | Fennel/Love2d      | https://gitlab.com/alexjgriffith/welcome-home-sunsun                                 |
+|  4 | The Price Of A Cup Of Coffee | https://goofist.itch.io/the-price-of-a-cup-of-coffee | Common Lisp/SDL    | on itch.io                                                                           |
+|  5 | Harmony                      | https://oofoe.itch.io/harmony                        | Racket             | on itch.io                                                                           |
+|  6 | Post-Man                     | https://borodust.itch.io/post-man                    | Common Lisp/Bodge  | https://github.com/borodust/post-man                                                 |
+|  7 | awwwliens                    | https://minasss.itch.io/awwwliens                    | Clojurescript/Pixi | https://github.com/fpischedda/minasss-games/tree/lisp-gamejam-oct-2019               |
+|  8 | Fetch Quest                  | https://realark.itch.io/fetch-quest                  | Common Lisp/Vert   | https://github.com/realark/fetch-quest                                               |
+|  9 | lisp video poker             | https://tonetheman.itch.io/lisp-video-poker          | Fennel/TIC80       | https://github.com/tonetheman/autumn_lisp_jam_2019                                   |
+| 10 | drifter                      | https://sendai.itch.io/drifter                       | Common Lisp/CEPL   | https://github.com/azimut/incandescent/tree/a2eb9cc81f4fde5e14c6653ed01aca5310239c1b |
+| 11 | undead-dungeon               | https://decent-username.itch.io/undead-dungeon       | Common Lisp/Bodge  | https://gitlab.com/decent-username/undead-dungeon                                    |
+| 12 | bullet war                   | ?                                                    | ?                  | ?                                                                                    |
+| 13 | Turtle Graphics              | https://jmc-design.itch.io/turtle-graphics           | Common Lisp        | on itch.io                                                                           |
+| 14 | Super Janet Typist           | https://sepisoad.itch.io/super-janet-typist          | Janet/Raylib       | https://github.com/sepisoad/super-janet-typist/                                      |
+* DONE 2019 Lisp Jam Spring
+https://itch.io/jam/lisp-game-jam-2019/results
+|  # | Name                                 | URL                                                            | Language               | Source                                                                               |
+|----+--------------------------------------+----------------------------------------------------------------+------------------------+--------------------------------------------------------------------------------------|
+|  1 | this is my mech                      | https://technomancy.itch.io/this-is-my-mech                    | Fennel/TIC80           | https://gitlab.com/emmabukacek/this-is-my-mech                                       |
+|  2 | Decent Magician Of the Moldy Dungeon | https://moldybits.itch.io/decent-magician-of-the-moldy-dungeon | Common Lisp/Bodge      | https://gitlab.com/decent-username/dmomd                                             |
+|  3 | Hats in the Deep                     | https://selfsame.itch.io/hats                                  | Fennel/TIC80           | https://notabug.org/selfsame/aaa                                                     |
+|  4 | Fallen                               | https://alexjgriffith.itch.io/fallen                           | Fennel/Love2d          | https://gitlab.com/alexjgriffith/fallen                                              |
+|  5 | Black Box                            | https://sjl.itch.io/black-box                                  | MakerLisp              | on itch.io                                                                           |
+|  6 | Operation "Operation"                | https://pkulev.itch.io/o2                                      | Common Lisp/SDL        | https://github.com/pkulev/o2                                                         |
+|  7 | pacifish                             | https://realark.itch.io/pacifish                               | Common Lisp/Vert       | https://gitlab.com/_ark_/pacifish                                                    |
+|  8 | NOTALONE: AGAIN                      | https://borodust.itch.io/notalone-again                        | Common Lisp/Bodge      | https://github.com/borodust/notalone-again                                           |
+|  9 | Draggin' Dragon                      | https://oofoe.itch.io/draggin-dragon                           | Racket                 | on itch.io                                                                           |
+| 10 | Pong Fight                           | https://efeijo.itch.io/pong-fight                              | Common Lisp/Bodge      | https://github.com/eliasfeijo/cl-pong-game                                           |
+| 11 | ?                                    | ?                                                              | ?                      | ?                                                                                    |
+| 12 | Knockoff                             | https://kolen.itch.io/knockoff                                 | Fennel/TIC80           | https://github.com/kolen/knockoff                                                    |
+| 13 | Magnetic Drift                       | https://srasu.itch.io/magnetic-drift                           | Common Lisp/CEPL       | https://github.com/IGJoshua/magnetic-drift                                           |
+| 14 | Protect The Planets!                 | https://psilord.itch.io/protect-the-planets                    | Common Lisp/FirstLight | on itch.io                                                                           |
+| 15 | Darkness Looming                     | https://awkravchuk.itch.io/darkness-looming                    | Racket/SDL             | https://github.com/lockie/racket-engine/blob/1.0/tiled.rkt                           |
+| 16 | Renderman                            | https://sendai.itch.io/renderman                               | Common Lisp/CEPL       | https://github.com/azimut/incandescent/tree/448bd5f2e71feef5776c71e04800b51f512c73ec |
+| 17 | Split-Shot                           | https://github.com/smithzvk/Split-Shot                         | Common Lisp/Bodge      | https://github.com/smithzvk/Split-Shot                                               |
+| 18 | Eldritch World                       | https://mdhughes.itch.io/eldritch-world                        | Chicken                | on itch.io                                                                           |
+| 19 | Lispout                              | ?                                                              | ?                      | ?                                                                                    |
 * DONE 2018 Lisp Jam Autumn
   https://itch.io/jam/autumn-lisp-game-jam-2018/
 |  # | Name                    | URL                                                   | Language    | Source                                                   |
@@ -96,34 +172,34 @@ https://itch.io/jam/lisp-game-jam-2022
 | 12 | Slime Clicker           | https://3b.itch.io/slime-clicker                      | Common Lisp | on itch.io                                               |
 * DONE 2018 Lisp Jam Spring
   https://itch.io/jam/lisp-game-jam-2018/
-|  # | Name                            | URL                                                    | Language    | Source                                            |
-|----+---------------------------------+--------------------------------------------------------+-------------+---------------------------------------------------|
-|  1 | EXO_encounter 667               | https://technomancy.itch.io/exo-encounter-667          | Fennel      | https://git.sr.ht/~technomancy/exo-encounter-667  |
-|  2 | Gravity: Fall                   | https://verma.itch.io/gravity-fall                     | Fennel      | https://github.com/verma/gravity-fall             |
-|  3 | Ball Z: Second Dimension        | https://borodust.itch.io/ball-z-second-dimension       | Common Lisp | https://github.com/borodust/ball-z-2d             |
-|  4 | Need for Seeds                  | https://tmw.itch.io/need-for-seeds                     | Fennel      | https://github.com/t-mw/need-for-seeds            |
-|  5 | mc-wolf3d                       | https://josrr.itch.io/mc-wolf3d                        | Common Lisp | https://github.com/josrr/mc-wolf3d                |
-|  6 | Orb                             | https://baggers.itch.io/orb                            | Common Lisp | https://github.com/cbaggers/orb                   |
-|  7 | Minimal Danmaku Simulator       | https://pixel-outlaw.itch.io/minimal-danmaku-simulator | Common Lisp | https://github.com/RyanBurnside/mds               |
-|  8 | Castle Monsterous               | https://oofoe.itch.io/castle-monsterous                | Racket      | on itch.io                                        |
-|  9 | Lisp vs Blub Empire             | https://zoebourdon.itch.io/lisp-vs-blub-empire         | Racket      | https://github.com/euhmeuh/wasm-adventure/        |
-| 10 | Fancy Free                      | https://spk121.itch.io/fancy-free                      | Scheme?     | https://github.com/spk121/burro                   |
-| 11 | Frog Collect Cheese             | https://cdaddr.itch.io/frog-collect-cheese             | Fennel?     | on itch.io                                        |
-| 12 | Graviton                        | https://svmbrown.itch.io/graviton                      | Clojue      | https://github.com/yogthos/graviton               |
-| 13 | Clobble                         | https://inaimathi.itch.io/clobble                      | ?           | ?                                                 |
-| 14 | Squares-lgj                     | https://orbaruk.itch.io/squares-lgj                    | Clojure     | https://github.com/OrBaruk/squares-lgj            |
-| 15 | dog-eat-food-world              | https://wizrd.itch.io/dog-eat-food-world               | Urn(love2d) | https://github.com/ebuckthal/dog-food             |
-| 16 | Bombing-Chap                    | https://baggers.itch.io/bombing-chap                   | Common Lisp | https://github.com/cbaggers/bomber-chap/          |
-| 17 | Sudoku Junction                 | https://selfsame.itch.io/sudoku-junction               | Clojure     | https://github.com/selfsame/ld41                  |
-| 18 | Labyrinth                       | https://ivanov-andrey.itch.io/labyrinth                | ?           | https://github.com/Ivana-/Liscript-GUI-Java-Swing |
-| 19 | Bicycle Beat'em Up              | https://lislis.itch.io/bicycle-beatem-up               | Clojure     | https://github.com/lislis/bicycle-beat-em-up/     |
-| 20 | Merlin's Teleportation Troubles | https://larkenx.itch.io/merlins-teleportation-troubles | Racket      | https://github.com/Larkenx/LispGameJame2018       |
-| 21 | Soko Scheme                     | ?                                                      | Racket      | https://github.com/bor0/soko-scheme               |
-| 22 | Orbit Defense Strikeforce       | https://luksamuk.itch.io/cl-ods                        | Common Lisp | https://github.com/luksamuk/lispgj2018            |
-| 23 | aqZ5                            | https://sordidaugust.itch.io/aqz5                      | Common Lisp | on itch.io                                        |
-| 24 | Deathpong                       | https://zuluinuoe.itch.io/deathpong                    | Common Lisp | on itch.io                                        |
-| 25 | Vintage                         | https://sjl.itch.io/vintage                            | Common Lisp | on itch.io                                        |
-| 26 | Stupid snake game               | https://porky11.itch.io/stupid-snake-game              | ?           | on itch.io                                        |
+|  # | Name                            | URL                                                    | Language               | Source                                            |
+|----+---------------------------------+--------------------------------------------------------+------------------------+---------------------------------------------------|
+|  1 | EXO_encounter 667               | https://technomancy.itch.io/exo-encounter-667          | Fennel                 | https://git.sr.ht/~technomancy/exo-encounter-667  |
+|  2 | Gravity: Fall                   | https://verma.itch.io/gravity-fall                     | Fennel                 | https://github.com/verma/gravity-fall             |
+|  3 | Ball Z: Second Dimension        | https://borodust.itch.io/ball-z-second-dimension       | Common Lisp            | https://github.com/borodust/ball-z-2d             |
+|  4 | Need for Seeds                  | https://tmw.itch.io/need-for-seeds                     | Fennel                 | https://github.com/t-mw/need-for-seeds            |
+|  5 | mc-wolf3d                       | https://josrr.itch.io/mc-wolf3d                        | Common Lisp            | https://github.com/josrr/mc-wolf3d                |
+|  6 | Orb                             | https://baggers.itch.io/orb                            | Common Lisp            | https://github.com/cbaggers/orb                   |
+|  7 | Minimal Danmaku Simulator       | https://pixel-outlaw.itch.io/minimal-danmaku-simulator | Common Lisp            | https://github.com/RyanBurnside/mds               |
+|  8 | Castle Monsterous               | https://oofoe.itch.io/castle-monsterous                | Racket                 | on itch.io                                        |
+|  9 | Lisp vs Blub Empire             | https://zoebourdon.itch.io/lisp-vs-blub-empire         | Racket                 | https://github.com/euhmeuh/wasm-adventure/        |
+| 10 | Fancy Free                      | https://spk121.itch.io/fancy-free                      | Scheme?                | https://github.com/spk121/burro                   |
+| 11 | Frog Collect Cheese             | https://cdaddr.itch.io/frog-collect-cheese             | Fennel?                | on itch.io                                        |
+| 12 | Graviton                        | https://svmbrown.itch.io/graviton                      | Clojurescript/Reagent  | https://github.com/yogthos/graviton               |
+| 13 | Clobble                         | https://inaimathi.itch.io/clobble                      | ?                      | ?                                                 |
+| 14 | Squares-lgj                     | https://orbaruk.itch.io/squares-lgj                    | Clojurescript/Quil     | https://github.com/OrBaruk/squares-lgj            |
+| 15 | dog-eat-food-world              | https://wizrd.itch.io/dog-eat-food-world               | Urn(love2d)            | https://github.com/ebuckthal/dog-food             |
+| 16 | Bombing-Chap                    | https://baggers.itch.io/bombing-chap                   | Common Lisp            | https://github.com/cbaggers/bomber-chap/          |
+| 17 | Sudoku Junction                 | https://selfsame.itch.io/sudoku-junction               | Clojure/Unity          | https://github.com/selfsame/ld41                  |
+| 18 | Labyrinth                       | https://ivanov-andrey.itch.io/labyrinth                | ?                      | https://github.com/Ivana-/Liscript-GUI-Java-Swing |
+| 19 | Bicycle Beat'em Up              | https://lislis.itch.io/bicycle-beatem-up               | Clojurescript/Playcljs | https://github.com/lislis/bicycle-beat-em-up/     |
+| 20 | Merlin's Teleportation Troubles | https://larkenx.itch.io/merlins-teleportation-troubles | Racket                 | https://github.com/Larkenx/LispGameJame2018       |
+| 21 | Soko Scheme                     | ?                                                      | Racket                 | https://github.com/bor0/soko-scheme               |
+| 22 | Orbit Defense Strikeforce       | https://luksamuk.itch.io/cl-ods                        | Common Lisp            | https://github.com/luksamuk/lispgj2018            |
+| 23 | aqZ5                            | https://sordidaugust.itch.io/aqz5                      | Common Lisp            | on itch.io                                        |
+| 24 | Deathpong                       | https://zuluinuoe.itch.io/deathpong                    | Common Lisp            | on itch.io                                        |
+| 25 | Vintage                         | https://sjl.itch.io/vintage                            | Common Lisp            | on itch.io                                        |
+| 26 | Stupid snake game               | https://porky11.itch.io/stupid-snake-game              | ?                      | on itch.io                                        |
 * DONE 2017 Lisp Jam (Hard Mode)
 https://itch.io/jam/lisp-game-jam-2017-hard-mode
 | # | Name                       | URL                                                  | Language          | Source                               |
@@ -178,14 +254,14 @@ https://itch.io/jam/lisp-game-jam-2017-easy-mode
 | Life is so Pretty | https://kooda.itch.io/life-is-so-pretty                                                                                          | Scheme        | https://github.com/kdltr/life-is-so-pretty              |
 | lisparuga         | https://davexunit.itch.io/lisparuga                                                                                              | Scheme        | on itch.io                                              |
 * DONE 2016 Lisp Jam August
-| Name          | URL                                           | Language       | Source                                                |
-|---------------+-----------------------------------------------+----------------+-------------------------------------------------------|
-| LEA           |                                               |                |                                                       |
-| Fossa         | ?                                             | Clojure        | https://github.com/chimerror/fossa                    |
-| Surface V     | https://selfsame.itch.io/surface-v            | Clojure(Unity) | https://github.com/selfsame/lisp-jam                  |
-| Cloud Fighter | https://retrogradeorbit.itch.io/cloud-fighter | ClojureScript  | https://github.com/retrogradeorbit/cloud-fighter      |
-| Tubed         | https://phuda.itch.io/tubed                   | Common Lisp    | https://github.com/honix/Lisp-games/tree/master/Tubed |
-| Silt 2        | https://sjl.itch.io/silt-2                    | Common Lisp    | https://github.com/sjl/silt2                          |
+| Name          | URL                                           | Language      | Source                                                |
+|---------------+-----------------------------------------------+---------------+-------------------------------------------------------|
+| LEA           |                                               |               |                                                       |
+| Fossa         | ?                                             | Clojure       | https://github.com/chimerror/fossa                    |
+| Surface V     | https://selfsame.itch.io/surface-v            | Clojure/Unity | https://github.com/selfsame/lisp-jam                  |
+| Cloud Fighter | https://retrogradeorbit.itch.io/cloud-fighter | ClojureScript | https://github.com/retrogradeorbit/cloud-fighter      |
+| Tubed         | https://phuda.itch.io/tubed                   | Common Lisp   | https://github.com/honix/Lisp-games/tree/master/Tubed |
+| Silt 2        | https://sjl.itch.io/silt-2                    | Common Lisp   | https://github.com/sjl/silt2                          |
 * DONE 2016 Lisp Jam Autumn
   https://itch.io/jam/autumn-2016-lisp-game-jam
 | Name   | URL                             | Language    | Source                             |
