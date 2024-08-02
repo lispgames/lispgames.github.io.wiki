@@ -78,6 +78,7 @@ Being a standardized language, it has several implementations. Popular choices f
 * [[Until It Dies]] [''STALLED'']
 
 = Utilities =
+* [https://gitlab.com/lockie/cl-astar cl-astar] is a heavily optimized yet flexible A* pathfinding algorithm implementation.
 * [https://gitlab.com/lockie/cl-fast-ecs cl-fast-ecs] is a library providing an implementation of the Entity-Component-System pattern, primarily focused on speed and interactive development.
 * [https://shirakumo.github.io/cl-fond/ cl-fond] This is a bindings library to libfond, a simple OpenGL text rendering engine.
 * [https://shirakumo.github.io/cl-gamepad cl-gamepad] This is a small wrapper library around libstem_gamepad, providing independent gamepad input support.
