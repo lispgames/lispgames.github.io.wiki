@@ -1,4 +1,5 @@
 ### 2024
+* [Autumn Lisp Game Jam 2024](https://itch.io/jam/autumn-lisp-game-jam-2024)
 * [Spring Lisp Game Jam 2024](https://itch.io/jam/spring-lisp-game-jam-2024)
 
 ### 2023
