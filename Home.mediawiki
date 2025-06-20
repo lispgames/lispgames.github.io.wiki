@@ -1,6 +1,6 @@
 '''Welcome to the Lisp Games Wiki!'''
 
-This wiki is the Official Community Portal®™ of the Lisp Games community, devoted to creating games and other interactive multimedia constructions with the programmable programming language, [https://en.wikipedia.org/wiki/Lisp_(programming_language) Lisp], in its various dialects: [https://en.wikipedia.org/wiki/Common_Lisp Common Lisp], [https://en.wikipedia.org/wiki/Scheme_(programming_language) Scheme], [https://en.wikipedia.org/wiki/Clojure Clojure], [https://github.com/vsedach/Parenscript Parenscript], [https://clojurescript.org ClojureScript], [https://en.wikipedia.org/wiki/Emacs_Lisp Emacs Lisp], [https://racket-lang.org/ Racket] and others. 
+This wiki is the Official Community Portal®™ of the Lisp Games community, devoted to creating games and other interactive multimedia constructions with the programmable programming language, [https://en.wikipedia.org/wiki/Lisp_(programming_language) Lisp], in its various dialects: [https://en.wikipedia.org/wiki/Common_Lisp Common Lisp], [https://en.wikipedia.org/wiki/Scheme_(programming_language) Scheme], [https://en.wikipedia.org/wiki/Clojure Clojure], [https://github.com/vsedach/Parenscript Parenscript], [https://clojurescript.org ClojureScript], [https://en.wikipedia.org/wiki/Emacs_Lisp Emacs Lisp], [https://racket-lang.org/ Racket], [https://fennel-lang.org/ Fennel], and others. 
 
 
 === Contributing ===
