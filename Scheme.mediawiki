@@ -5,8 +5,9 @@ Want to learn Scheme? Check out [[Learning Scheme]].
 * [http://www.pawfal.org/dave/index.cgi?Projects/Scheme%20Bricks Scheme Bricks]
 
 * [http://call-cc.org/ Chicken Scheme]
-** [http://wiki.call-cc.org/eggref/4/hypergiant Hypergiant], an OpenGL-based library for games and other interactive media applications
+** [http://wiki.call-cc.org/eggref/5/hypergiant Hypergiant], an OpenGL-based library for games and other interactive media applications
 ** [http://wiki.call-cc.org/eggref/4/doodle Doodle], a minimal game 'framework' inspired by LÖVE
+** [https://wiki.call-cc.org/eggref/6/raylib raylib bindings], very complete bindings for Raylib v6.2
 
 * [https://www.gnu.org/software/guile/ GNU Guile]
 ** [http://www.gnu.org/software/guile-sdl/ An Interface to SDL]
